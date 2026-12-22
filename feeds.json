@@ -9,7 +9,8 @@
       "url": "https://www.deepflood.com/rss.xml",
       "output": "deepflood.xml",
       "interval_minutes": 15,
-      "description": "DeepFlood 官方 RSS 静态镜像"
+      "max_items": 50,
+      "description": "DeepFlood 官方 RSS 去重滚动归档（保留最近 50 条）"
     },
     {
       "id": "nodeseek",
