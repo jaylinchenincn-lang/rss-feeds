@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from bilibili_collection import generate_collection_feed
-from rss_mirror import fetch_mirror
+from rss_mirror import fetch_mirror, fetch_rolling_archive
 
 TZ_CN = timezone(timedelta(hours=8))
 
@@ -81,7 +81,11 @@ def sync_one(feed: dict, site_url: str, out_dir: Path, seed_dir: Path, prev_stat
     try:
         ftype = feed["type"]
         if ftype == "mirror":
-            fetch_mirror(feed["url"], str(out_path))
+            max_items = feed.get("max_items")
+            if max_items:
+                fetch_rolling_archive(feed["url"], str(out_path), max_items=int(max_items))
+            else:
+                fetch_mirror(feed["url"], str(out_path))
         elif ftype == "bilibili_collection":
             generate_collection_feed(int(feed["uid"]), int(feed["sid"]), feed_url, str(out_path))
         else:

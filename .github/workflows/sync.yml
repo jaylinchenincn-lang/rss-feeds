@@ -2,7 +2,7 @@ name: Sync RSS Feeds & Deploy Pages
 
 on:
   schedule:
-    - cron: "5,20,35,50 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -23,7 +23,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  CYCLE_SECONDS: "900"
+  CYCLE_SECONDS: "300"
 
 jobs:
   sync:
@@ -86,7 +86,7 @@ jobs:
           set -uo pipefail
           recent=$(curl -sS -m 20 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/${WORKFLOW_FILE}/runs?per_page=30" | python3 -c "import sys,json,datetime;d=json.load(sys.stdin);now=datetime.datetime.now(datetime.timezone.utc);print(sum(1 for r in d.get('workflow_runs',[]) if (now-datetime.datetime.fromisoformat(r['created_at'].replace('Z','+00:00'))).total_seconds() < 3000))" 2>/dev/null || echo 0)
           echo "最近 50 分钟内运行次数：${recent}"
-          if [ "${recent:-0}" -ge 6 ]; then
+          if [ "${recent:-0}" -ge 18 ]; then
             echo "::warning::最近 50 分钟运行次数过多（${recent}），本轮不续链"
           else
             code=$(curl -sS -m 20 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/${WORKFLOW_FILE}/dispatches" -d '{"ref":"main"}' -o /tmp/dispatch.out -w '%{http_code}')

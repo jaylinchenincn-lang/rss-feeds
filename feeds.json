@@ -12,6 +12,16 @@
       "description": "DeepFlood 官方 RSS 静态镜像"
     },
     {
+      "id": "nodeseek",
+      "name": "NodeSeek",
+      "type": "mirror",
+      "url": "https://rss.nodeseek.com/",
+      "output": "nodeseek.xml",
+      "interval_minutes": 5,
+      "max_items": 500,
+      "description": "NodeSeek 高频去重滚动归档（每 5 分钟抓取，保留最近 500 条防漏帖）"
+    },
+    {
       "id": "keji-weekly",
       "name": "科技每周补全（B 站合集）",
       "type": "bilibili_collection",
