@@ -1,6 +1,6 @@
 # RSS Feeds（合并托管）
 
-把原来分散的 `deepflood-rss` 和 `bilibili-rss` 合并为 **1 个公开 GitHub 仓库**，由 GitHub Actions 并发抓取、GitHub Pages 静态分发。
+由 GitHub Actions 并发抓取、GitHub Pages 静态分发。
 
 每个订阅源都是**独立的 `.xml` 文件**，在 RSS 阅读器里分别订阅，互不干扰。
 
