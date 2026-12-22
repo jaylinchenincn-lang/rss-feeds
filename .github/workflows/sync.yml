@@ -1,0 +1,109 @@
+name: Sync RSS Feeds & Deploy Pages
+
+on:
+  schedule:
+    - cron: "5,20,35,50 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "忽略单源刷新间隔，强制抓取全部订阅源"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write   # 强推 gh-pages 分支（不往 main 堆 commit）
+  actions: write    # 用 GITHUB_TOKEN 自续链 workflow_dispatch
+
+concurrency:
+  group: sync-rss-feeds
+  cancel-in-progress: false
+
+env:
+  CYCLE_SECONDS: "900"
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Record start time
+        run: echo "START_TS=$(date +%s)" >> "$GITHUB_ENV"
+
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Restore previous gh-pages snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf public
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
+            git clone --depth=1 --branch gh-pages "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" public
+            rm -rf public/.git
+            echo "已恢复上一轮 gh-pages 静态快照"
+          else
+            mkdir -p public
+            echo "首次运行，将使用仓库内置种子 feeds/ 初始化"
+          fi
+
+      - name: Sync all RSS feeds
+        id: fetch
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -uo pipefail
+          FORCE_FLAG=""
+          if [ "${{ inputs.force }}" = "true" ]; then
+            FORCE_FLAG="--force"
+          fi
+          python3 scripts/sync_all.py --config feeds.json --out public --seed feeds --template site/index.html $FORCE_FLAG
+
+      - name: Publish to gh-pages branch
+        if: steps.fetch.outputs.deploy == 'true'
+        shell: bash
+        env:
+          GIT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd public
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "deploy: update rss feeds ($(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M') UTC+8)"
+          git push -f -q "https://x-access-token:${GIT_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:gh-pages
+          echo "已覆盖发布到 gh-pages 分支"
+
+      - name: Chain next run and pace
+        if: always()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WORKFLOW_FILE: sync.yml
+        run: |
+          set -uo pipefail
+          recent=$(curl -sS -m 20 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/${WORKFLOW_FILE}/runs?per_page=30" | python3 -c "import sys,json,datetime;d=json.load(sys.stdin);now=datetime.datetime.now(datetime.timezone.utc);print(sum(1 for r in d.get('workflow_runs',[]) if (now-datetime.datetime.fromisoformat(r['created_at'].replace('Z','+00:00'))).total_seconds() < 3000))" 2>/dev/null || echo 0)
+          echo "最近 50 分钟内运行次数：${recent}"
+          if [ "${recent:-0}" -ge 6 ]; then
+            echo "::warning::最近 50 分钟运行次数过多（${recent}），本轮不续链"
+          else
+            code=$(curl -sS -m 20 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/${WORKFLOW_FILE}/dispatches" -d '{"ref":"main"}' -o /tmp/dispatch.out -w '%{http_code}')
+            echo "触发下一次运行的 HTTP 状态：${code}"
+            if [ "$code" != "204" ]; then
+              cat /tmp/dispatch.out; echo
+            fi
+          fi
+          elapsed=$(( $(date +%s) - START_TS ))
+          wait_s=$(( CYCLE_SECONDS - elapsed ))
+          if [ "$wait_s" -gt 0 ]; then
+            echo "等待 ${wait_s}s 后结束本轮，由已排队的下一次运行接手"
+            sleep "$wait_s"
+          fi
+
+      - name: Fail if any feed failed
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::warning::本轮有订阅源抓取失败，已保留上一次成功的 XML；下一次运行已继续排队"
+          exit 1

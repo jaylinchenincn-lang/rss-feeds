@@ -1,0 +1,25 @@
+{
+  "site_title": "RSS Feeds",
+  "site_url": "https://jaylinchenincn-lang.github.io/rss-feeds/",
+  "feeds": [
+    {
+      "id": "deepflood",
+      "name": "DeepFlood",
+      "type": "mirror",
+      "url": "https://www.deepflood.com/rss.xml",
+      "output": "deepflood.xml",
+      "interval_minutes": 15,
+      "description": "DeepFlood 官方 RSS 静态镜像"
+    },
+    {
+      "id": "keji-weekly",
+      "name": "科技每周补全（B 站合集）",
+      "type": "bilibili_collection",
+      "uid": 67079745,
+      "sid": 3173076,
+      "output": "keji-weekly.xml",
+      "interval_minutes": 30,
+      "description": "UP 主 玄离199 合集「科技每周补全」全量 RSS"
+    }
+  ]
+}
