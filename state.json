@@ -1,0 +1,50 @@
+{
+  "updated_at": "2026-12-26 23:32:01",
+  "feeds": {
+    "deepflood": {
+      "id": "deepflood",
+      "name": "DeepFlood",
+      "output": "deepflood.xml",
+      "url": "https://jaylinchenincn-lang.github.io/rss-feeds/deepflood.xml",
+      "description": "DeepFlood 官方 RSS 去重滚动归档（保留最近 50 条）",
+      "interval_minutes": 15,
+      "status": "ok",
+      "item_count": 50,
+      "latest_title": "哥哥们 ChatGPT Plus 订阅一个月 这个价格如何？",
+      "last_checked_ts": 1798298499,
+      "last_success_at": "2026-12-26 23:21:39",
+      "last_error": "",
+      "last_run_result": "skip"
+    },
+    "keji-weekly": {
+      "id": "keji-weekly",
+      "name": "科技每周补全（B 站合集）",
+      "output": "keji-weekly.xml",
+      "url": "https://jaylinchenincn-lang.github.io/rss-feeds/keji-weekly.xml",
+      "description": "UP 主 玄离199 合集「科技每周补全」全量 RSS",
+      "interval_minutes": 30,
+      "status": "ok",
+      "item_count": 132,
+      "latest_title": "【科技补全134】博客园发170万篇虚假文章污染AI；全球网友自发抢救安娜的档案；必应被假AI工具大量投毒；",
+      "last_checked_ts": 1798298499,
+      "last_success_at": "2026-12-26 23:21:39",
+      "last_error": "",
+      "last_run_result": "skip"
+    },
+    "nodeseek": {
+      "id": "nodeseek",
+      "name": "NodeSeek",
+      "output": "nodeseek.xml",
+      "url": "https://jaylinchenincn-lang.github.io/rss-feeds/nodeseek.xml",
+      "description": "NodeSeek 高频去重滚动归档（每 5 分钟抓取，保留最近 500 条防漏帖）",
+      "interval_minutes": 5,
+      "status": "ok",
+      "item_count": 500,
+      "latest_title": "【NQ留档】TotHost",
+      "last_checked_ts": 1798299121,
+      "last_success_at": "2026-12-26 23:32:01",
+      "last_error": "",
+      "last_run_result": "updated"
+    }
+  }
+}
