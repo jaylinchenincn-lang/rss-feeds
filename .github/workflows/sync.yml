@@ -89,10 +89,22 @@ jobs:
           if [ "${recent:-0}" -ge 18 ]; then
             echo "::warning::最近 50 分钟运行次数过多（${recent}），本轮不续链"
           else
-            code=$(curl -sS -m 20 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/${WORKFLOW_FILE}/dispatches" -d '{"ref":"main"}' -o /tmp/dispatch.out -w '%{http_code}')
-            echo "触发下一次运行的 HTTP 状态：${code}"
+            code="000"
+            for attempt in 1 2 3; do
+              code=$(curl -sS --retry 2 --retry-all-errors -m 30 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/${WORKFLOW_FILE}/dispatches" -d '{"ref":"main"}' -o /tmp/dispatch.out -w '%{http_code}' || echo "000")
+              echo "触发下一次运行（第 ${attempt} 次）HTTP 状态：${code}"
+              if [ "$code" = "204" ]; then
+                break
+              fi
+              if [ -s /tmp/dispatch.out ]; then
+                cat /tmp/dispatch.out; echo
+              fi
+              if [ "$attempt" -lt 3 ]; then
+                sleep $(( attempt * 10 ))
+              fi
+            done
             if [ "$code" != "204" ]; then
-              cat /tmp/dispatch.out; echo
+              echo "::warning::连续 3 次触发下一次运行失败（最后状态：${code}）"
             fi
           fi
           elapsed=$(( $(date +%s) - START_TS ))
