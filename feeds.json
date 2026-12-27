@@ -31,6 +31,15 @@
       "output": "keji-weekly.xml",
       "interval_minutes": 30,
       "description": "UP 主 玄离199 合集「科技每周补全」全量 RSS"
+    },
+    {
+      "id": "v2ex-tech",
+      "name": "V2EX - 技术",
+      "type": "mirror",
+      "url": "https://www.v2ex.com/feed/tab/tech.xml",
+      "output": "v2ex-tech.xml",
+      "interval_minutes": 10,
+      "description": "V2EX 技术节点官方 Atom 静态镜像（绕开国内直连超时）"
     }
   ]
 }
