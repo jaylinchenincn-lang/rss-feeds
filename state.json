@@ -1,0 +1,65 @@
+{
+  "updated_at": "2027-01-03 02:48:27",
+  "feeds": {
+    "deepflood": {
+      "id": "deepflood",
+      "name": "DeepFlood",
+      "output": "deepflood.xml",
+      "url": "https://jaylinchenincn-lang.github.io/rss-feeds/deepflood.xml",
+      "description": "DeepFlood 官方 RSS 去重滚动归档（保留最近 50 条）",
+      "interval_minutes": 15,
+      "status": "ok",
+      "item_count": 50,
+      "latest_title": "Dario Amodei 欢迎三项 AI 芯片出口管制法案正式生效",
+      "last_checked_ts": 1798915401,
+      "last_success_at": "2027-01-03 02:43:21",
+      "last_error": "",
+      "last_run_result": "skip"
+    },
+    "v2ex-tech": {
+      "id": "v2ex-tech",
+      "name": "V2EX - 技术",
+      "output": "v2ex-tech.xml",
+      "url": "https://jaylinchenincn-lang.github.io/rss-feeds/v2ex-tech.xml",
+      "description": "V2EX 技术节点官方 Atom 静态镜像（绕开国内直连超时）",
+      "interval_minutes": 10,
+      "status": "ok",
+      "item_count": 50,
+      "latest_title": "开源项目：分享文件很简单，选中文件，得到分享链接",
+      "last_checked_ts": 1798915401,
+      "last_success_at": "2027-01-03 02:43:21",
+      "last_error": "",
+      "last_run_result": "skip"
+    },
+    "keji-weekly": {
+      "id": "keji-weekly",
+      "name": "科技每周补全（B 站合集）",
+      "output": "keji-weekly.xml",
+      "url": "https://jaylinchenincn-lang.github.io/rss-feeds/keji-weekly.xml",
+      "description": "UP 主 玄离199 合集「科技每周补全」全量 RSS",
+      "interval_minutes": 30,
+      "status": "ok",
+      "item_count": 133,
+      "latest_title": "【科技补全135】Claude偷数据接连被抓，Anthropic反复道歉；谷歌Gemini 4代码被盗；2027国补新政调整，手机、电脑退出；",
+      "last_checked_ts": 1798915401,
+      "last_success_at": "2027-01-03 02:43:21",
+      "last_error": "",
+      "last_run_result": "skip"
+    },
+    "nodeseek": {
+      "id": "nodeseek",
+      "name": "NodeSeek",
+      "output": "nodeseek.xml",
+      "url": "https://jaylinchenincn-lang.github.io/rss-feeds/nodeseek.xml",
+      "description": "NodeSeek 高频去重滚动归档（每 5 分钟抓取，保留最近 500 条防漏帖）",
+      "interval_minutes": 5,
+      "status": "ok",
+      "item_count": 500,
+      "latest_title": "Anthropic 因向 Sift 发送用户聊天标题面临窃听法集体诉讼",
+      "last_checked_ts": 1798915706,
+      "last_success_at": "2027-01-03 02:48:26",
+      "last_error": "",
+      "last_run_result": "updated"
+    }
+  }
+}

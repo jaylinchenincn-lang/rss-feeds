@@ -1,0 +1,1211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>V2EX - 技术</title>
+<subtitle>way to explore</subtitle>
+
+
+<link rel="alternate" type="text/html" href="https://www.v2ex.com/" />
+<link rel="self" type="application/atom+xml" href="https://www.v2ex.com/feed/tab/tech.xml" />
+<id>https://www.v2ex.com/</id>
+
+<updated>2027-01-02T18:12:46Z</updated>
+
+<rights>Copyright © 2010-2018, V2EX</rights>
+<entry>
+	<title>开源项目：分享文件很简单，选中文件，得到分享链接</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1268414#reply121" />
+	<id>tag:www.v2ex.com,2026-12-29:/t/1268414</id>
+	<published>2026-12-29T03:00:06Z</published>
+	<updated>2027-01-02T18:12:46Z</updated>
+	<author>
+		<name>doraemonki</name>
+		<uri>https://www.v2ex.com/member/doraemonki</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>分享的文件大小无限制，都是秒出链接。</p>
+<p>也可以自己部署免费的 cloudflare。</p>
+<p>有桌面版和 CLI 可选。</p>
+<p>仓库：<a href="https://github.com/WindShare/windshare" rel="nofollow">https://github.com/WindShare/windshare</a></p>
+
+	]]></content>
+</entry><entry>
+	<title>不工作以后太无聊了怎么办</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269422#reply35" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269422</id>
+	<published>2027-01-02T07:59:46Z</published>
+	<updated>2027-01-02T18:09:02Z</updated>
+	<author>
+		<name>t0m1sacat</name>
+		<uri>https://www.v2ex.com/member/t0m1sacat</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>做了个人需求的几个小项目后也没有动力继续往下做了，因为要带娃所以空闲时间基本和上班族是错开的，导致也没办法和朋友们一起玩耍。平时送完娃就开始刷抖音、看 B 站。然后接娃带娃日复一日。</p>
+
+	]]></content>
+</entry><entry>
+	<title>codex 额度消耗那么快吗</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269417#reply18" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269417</id>
+	<published>2027-01-02T07:22:39Z</published>
+	<updated>2027-01-02T18:08:18Z</updated>
+	<author>
+		<name>young1</name>
+		<uri>https://www.v2ex.com/member/young1</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>200 刀的 Pro 俩小时就用了 15%，我记得以前没那么不耐用啊。</p>
+
+	]]></content>
+</entry><entry>
+	<title>gmail 验证发出的手机短信验证码， iPhone 收不到，以前是可以收到的</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269382#reply18" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269382</id>
+	<published>2027-01-02T03:58:21Z</published>
+	<updated>2027-01-02T17:24:46Z</updated>
+	<author>
+		<name>jiuzhougege</name>
+		<uri>https://www.v2ex.com/member/jiuzhougege</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>不知道是跟升级系统有关系（<a href="https://www.v2ex.com/t/1269201?p=1#reply18" rel="nofollow">https://www.v2ex.com/t/1269201?p=1#reply18</a>）<br/>
++86 的 电信和移动都收不到。还是说最近风控严了？</p>
+
+	]]></content>
+</entry><entry>
+	<title>想做跑付生意的人别相信 “国内大厂蒸馏”</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269386#reply35" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269386</id>
+	<published>2027-01-02T04:15:41Z</published>
+	<updated>2027-01-02T16:39:35Z</updated>
+	<author>
+		<name>383394544</name>
+		<uri>https://www.v2ex.com/member/383394544</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>首先请对方定义什么是大厂，见过太多打着“国内大厂蒸馏”名义收号的骗子的人连国内模型厂的名字都报不全，只听过 deepseek 没听过 minimax 的比比皆是。</p>
+<p>真大厂难道搞不定在海外找几十号人注冊账号？真大厂需要偷偷摸摸找民间不知名人士牽头？真大厂会不懂风控一天报废几百个号？你是黄乐吗就帮大厂打工？n 道贩子只是看你好骗想拿你的号接他们的号台而已。</p>
+
+	]]></content>
+</entry><entry>
+	<title>codex 登录失败，有人遇到过吗</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269468#reply6" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269468</id>
+	<published>2027-01-02T14:11:57Z</published>
+	<updated>2027-01-02T14:34:18Z</updated>
+	<author>
+		<name>KedaArray</name>
+		<uri>https://www.v2ex.com/member/KedaArray</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>Sign-in could not be completed</p>
+<p>Token exchange failed: token endpoint returned status 403 Forbidden: Country, region, or territory not supported (request id: xxxxxxxxx-SIN)<br/>
+Error code<br/>
+token_exchange_failed<br/>
+Details<br/>
+Token exchange failed: token endpoint returned status 403 Forbidden: Country, region, or territory not supported (request id: xxxxxxxxxx-SIN)</p>
+<p>Return to Codex to retry, switch accounts, or contact your workspace admin if access is restricted.</p>
+<p>登录后提示如上，不敢多次尝试，担心封号<br/>
+挂的新加坡节点<br/>
+有人遇到过相同的问题吗</p>
+
+	]]></content>
+</entry><entry>
+	<title>用 ai 写稍微大点的项目，你们是怎么管上下文防止它乱改代码的？</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269449#reply12" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269449</id>
+	<published>2027-01-02T11:49:36Z</published>
+	<updated>2027-01-02T14:05:54Z</updated>
+	<author>
+		<name>lyl123321</name>
+		<uri>https://www.v2ex.com/member/lyl123321</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>我现在主要用反重力，发现同一个会话聊久了，一旦触发自动压缩，前面交代过的限制很容易失效，经常把别处正常的代码给改坏了。</p>
+<p>目前的做法是按前后端模块分开建会话，在 <a href="http://AGENTS.md" rel="nofollow">AGENTS.md</a> 里写清楚各自能动的目录，遇到反复踩的坑就让它记到文档里。对话轮数多了就让它整理一份当前进度的 md，新开一个会话接着写。</p>
+<p>就是每次手动切会话交接进度还是有点繁琐，有没有更省事的方案？</p>
+
+	]]></content>
+</entry><entry>
+	<title>整理了一份 App Store 高频拒审排查 Checklist（2.1 / 4.3 / 5.1.1 / 订阅内购），附 Resolution Center 回复模板</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269456#reply0" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269456</id>
+	<published>2027-01-02T13:02:58Z</published>
+	<updated>2027-01-02T12:57:58Z</updated>
+	<author>
+		<name>jason2www</name>
+		<uri>https://www.v2ex.com/member/jason2www</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>最近帮自己和身边朋友折腾过几次 iOS 提审，发现很多拒审其实不是代码本身有多复杂，而是审核员看到的环境和我们本地开发机完全不一致，加上回复没踩到条款点上，导致来回拉锯好几轮。</p>
+<p>整理了一份偏实战的排查顺序，给近期准备提审的独立开发者或小团队参考：</p>
+<h3>1. Guideline 2.1（信息不全 / 性能崩溃）</h3>
+<p>不要第一时间只看 Crash 日志，先按这 4 条排：</p>
+<ul>
+<li><strong>审核网络环境</strong>：Apple 审核大概率在海外 IPv6 / NAT64 环境下测。如果后端接口强依赖国内短信验证码、国内 CDN 或未做 IPv6 兼容，审核员点登录后直接超时，通常会直接给 2.1。</li>
+<li><strong>测试账号与预置数据</strong>：不要只给一个空账号。尽量提前灌好演示数据，把登录方式、测试账号密码、核心功能进入路径写在 <code>Review Notes</code> 第一行。</li>
+<li><strong>iPad 兼容模式 / 小屏布局</strong>：即使只做了 iPhone App，审核员也经常用 iPad 跑兼容模式。按钮被遮挡、弹窗关不掉、底部安全区错位，经常会被直接归类为“功能不可用”。</li>
+<li><strong>强环境依赖功能</strong>：如果 App 依赖特定外设、特定地区或复杂前置条件，纯文字解释几乎没用，直接附一段 60–90 秒无剪辑操作录屏链接（确保海外可直连访问）。</li>
+</ul>
+<h3>2. Guideline 4.3（重复应用 / Spam）</h3>
+<p>4.3 最忌讳“改个主题色和图标就重提”，很容易越提越严：</p>
+<ul>
+<li><strong>先看是否踩了模板/套壳雷区</strong>：AI 套壳、常见工具类、大量静态/占位页面是重灾区。先把无实际功能的占位 Tab 或半成品页面砍掉，宁可功能少而闭环，不要凑页面数。</li>
+<li><strong>对齐元数据</strong>：检查 App 名称、副标题、截图和实际首屏功能是否一致，去掉与主功能无关的关键词堆砌。</li>
+<li><strong>申诉重点不是“证明原创”，而是“证明差异化体验”</strong>：逐条列出核心功能路径，说明目标场景与同类常规工具的不同，最好配截图或短录屏。</li>
+</ul>
+<h3>3. Guideline 5.1.1（隐私合规 / 数据收集）</h3>
+<ul>
+<li><strong>强制登录（5.1.1(v)）</strong>：如果 App 不是强账号强社交型产品，尽量允许先游客浏览核心界面，等到触发保存/同步/付费等必须建档的动作再弹登录。</li>
+<li><strong>账号删除入口</strong>：只要支持在 App 内注册账号，就必须在 App 内提供<strong>发起删除账号</strong>的完整入口（不能只写一句“发邮件联系客服删除”）。</li>
+<li><strong>权限弹窗与 <code>Info.plist</code> 文案</strong>：不要一启动首页就连续弹相机/相册/通知/定位权限；权限用途文案别写“为了提供更好的服务”，写清具体场景（例如“用于在编辑页上传头像”）。</li>
+<li><strong>隐私标签与 <code>PrivacyInfo.xcprivacy</code> 对齐</strong>：第三方统计、崩溃收集、广告或登录 SDK 采集的数据，必须和 App Store Connect 后台勾选的隐私标签一致。</li>
+</ul>
+<h3>4. Guideline 3.1.1 / 3.1.2（内购与订阅）</h3>
+<ul>
+<li>订阅付费页必须清晰展示：价格、订阅周期、自动续费与取消方式，并保留可用的 <strong>Restore Purchases（恢复购买）</strong> 按钮。</li>
+<li>隐私政策（Privacy Policy）和使用条款（Terms of Use / EULA）链接必须在 App 内和后台都可正常打开。</li>
+<li>数字内容/虚拟会员不要引导外链支付或隐藏入口，容易触发 3.1.1 直接重罚。</li>
+</ul>
+<h3>5. Resolution Center 回复避坑</h3>
+<ul>
+<li>不要情绪化质问审核员，也不要只回一句 <code>Fixed, please review again</code>。</li>
+<li>
+建议固定三段式回复（英文尽量简洁直白）：<ol>
+<li><strong>对应条款</strong>：点明针对哪条 Guideline（如 <code>Regarding Guideline 5.1.1(v)...</code>）。</li>
+<li><strong>具体改动</strong>：列出改了哪些界面/逻辑，或说明为何符合条款。</li>
+<li><strong>1 分钟复现路径</strong>：<code>Step 1 -&gt; Step 2 -&gt; Step 3</code>，顺带附上测试账号或录屏链接，降低审核员理解成本。</li>
+</ol>
+</li>
+</ul>
+<hr/>
+<p>上面是平时踩坑攒下的通用清单，欢迎补充指正。<br/>
+如果刚好有独立开发者或小团队卡在拒审邮件看不懂真实驳回点、急着定位修改清单的，业余时间也可以帮忙做 1v1 排查和回复建议（纯排查定位清单，不接整包开发，不承诺包过，走闲鱼担保）。有需要可以把拒审邮件截图（脱敏）发到邮箱（Base64）：<code>Nzk0NDI0NzA5QHFxLmNvbQ==</code>，确认能解再聊。</p>
+
+	]]></content>
+</entry><entry>
+	<title>群晖 NAS 遭 C3RB3R 勒索病毒攻击后恢复实录</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269432#reply5" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269432</id>
+	<published>2027-01-02T09:35:18Z</published>
+	<updated>2027-01-02T12:45:54Z</updated>
+	<author>
+		<name>lishuolin</name>
+		<uri>https://www.v2ex.com/member/lishuolin</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>基于 28 万个加密文件的统计分析。</p>
+<p>去年 10 月，我的群晖 DS920+遭到了 C3RB3R 勒索病毒攻击，所有文件后缀变成了.L0CK3D，攻击的时候没来得及断开，快照也被删除，发现的时候已经是一片废墟。</p>
+<p>我用 ChatGPT 6.3 Astra 学习 Github 上 12 月之后最新的恢复手段，利用 Btrfs 的 CoW（写时复制）机制尝试恢复数据，没有支付赎金，也没有获取解密密钥。经过几天的尝试，累计导出了约 426GB 的数据。以下是让 AI 学习的 Github 链接：<br/>
+<a href="https://github.com/crt106/c3rb3r-btrfs-recovery" rel="nofollow">https://github.com/crt106/c3rb3r-btrfs-recovery</a><br/>
+<a href="https://github.com/hjs785053766/c3rb3r-btrfs-recovery" rel="nofollow">https://github.com/hjs785053766/c3rb3r-btrfs-recovery</a></p>
+<p>从文件大小来看，<br/>
+1MB 以下的 268094 个文件无一成功导出；<br/>
+1–5MB 的 14353 个文件，导出成功率为 98.49%；<br/>
+5–10MB 的 3107 个文件，成功率为 99.65%；<br/>
+10–50MB 的 2237 个文件，成功率为 98.75%；<br/>
+50–100MB 的 317 个文件，成功率为 97.48%；<br/>
+100MB–1GB 的 219 个文件，成功率为 98.63%；<br/>
+1GB 以上的 65 个文件则全部成功导出。</p>
+<p>总体来看，1MB 是一个非常明显的分界点：低于 1MB 的文件导出成功率为 0%，而 1MB 及以上的文件整体导出成功率达到 98.68%。对其中 288,392 个加密文件进行统计后，发现文件越大，恢复的可能性越高。特别是视频文件，按容量计算，MP4 的恢复率达到了 99.82%。我的两个运动相机备份目录，合计约 110GiB，全部成功导出，视频已经验证可以正常播放。</p>
+<p>进一步分析发现，C3RB3R 的加密文件存在三种模式：24002000、26002000 和 250a2000。第一种模式的文件全部恢复失败，后两种模式的导出成功率分别为 99.63%和 100%。推测这是因为勒索病毒通常对小文件进行完整加密，而对大文件进行部分加密。得益于 Btrfs 的 CoW 机制，部分被改写的原始数据仍可能保留在旧 extent 中，因此可以尝试重组原始文件。目前也尝试过寻找 Btrfs 历史文件系统树，希望恢复被完整加密的小文件，但暂时没有取得实质性进展。</p>
+<p>分享这段经历，主要是想告诉同样遭遇勒索病毒的 V 友：即使没有解密密钥，快照也被删除了，只要使用的是 Btrfs 文件系统，仍然有机会恢复相当一部分数据。不要急于格式化硬盘。我不是技术专家，所以只能依靠 AI 来做恢复。后续计划是用 Google Antigravity 跑 Gemini Neon 再做一次尝试，再不行就把完整的加密文件和 Btrfs 文件系统的记录备份到移动硬盘，然后重置 NAS。B 站上有人恢复了 3 年前移动硬盘中被勒索加密的所有数据，今后这些文件肯定也会被恢复的。</p>
+
+	]]></content>
+</entry><entry>
+	<title>启发式学习（HL）的 Python 代码，完全超出理解能力</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269414#reply16" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269414</id>
+	<published>2027-01-02T07:04:25Z</published>
+	<updated>2027-01-02T11:07:46Z</updated>
+	<author>
+		<name>rogwan</name>
+		<uri>https://www.v2ex.com/member/rogwan</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>OpenAI 研究工程师翁家翌（Jiayi Weng）宣布，使用 GPT-6.3 Astra 和启发式学习，仅用 365 字节的 Python 代码（包含全部权重），就输出了宇树刚开源的灵巧手转笔仿真任务。</p>
+<pre><code>play=lambda e:([],[[
+    ((ord(c)+26)%226-127)*.014 for c in (
+        'Æ«x¤sUɡų|Ŧ®kbLYrZ2S&lt;ûS&gt;9:.=^QU78nŬng%UJYC&lt;7/'
+        '827;4KtŤ`_dEţ4);X-1F3+IPCVA@ÇżƀŻ|gwų|šbjw[bL'
+        '^ 55PG7V,"D?=`HbŲ~`Ű£ƁŸbfFgeq}ŧpO=ÛE?[?8K.5I'
+        'L@K&lt;%4$ý%EÔá/c]";AI8ɡŬqŹuq¢ŰR0viX?![ìfohq#Èä'
+    )[int((
+        ((e[3]+1j*e[4])**1e-6).imag*-15278875
+        -139.94*e[2]+18.299+i
+    )%48/6)::8]
+] for i in range(48)])
+</code></pre>
+<p>如果这是描述世界模型正确的方式，说明人的智能水平相当于草履虫。</p>
+
+	]]></content>
+</entry><entry>
+	<title>怎么防 AI Agent 越改越烂？拿它把 Mac 客户端压到 14.4M 的实录</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269402#reply7" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269402</id>
+	<published>2027-01-02T05:53:42Z</published>
+	<updated>2027-01-02T11:03:00Z</updated>
+	<author>
+		<name>m175075367</name>
+		<uri>https://www.v2ex.com/member/m175075367</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>上个月在 V 站发过一篇复盘，聊怎么靠 AI 把我自用的开源 Mac 代理客户端（Pax Connect，GPL-3.0）从 <strong>960 MB 压到 230 MB</strong>。</p>
+<p>那篇发完后，很多朋友跟我有一样的体感：<strong>AI 干前半段活儿特别猛</strong>（到处都是明显冗余，随便指个方向就能砍掉一大截），<strong>但一进入后半段深水区就容易翻车</strong>——这时候你自己都不知道还能省哪儿，如果还只跟 Agent 说「帮我再优化一下内存」，它 90% 会开始瞎猜、改一堆无关痛痒的小循环，甚至把原本好好的界面和逻辑改出暗 Bug。</p>
+<p>这三周我继续用 AI Agent 把项目从 <code>v1.6</code> 迭代到了 <code>v2.4.0</code>，把关掉窗口后的界面物理内存又从 <strong>80.2 MB 压到了 14.4 MB</strong>（开启 TUN 代理整套后台实测 <code>72 MiB</code>，空载后台 <code>~48–76 MB</code>，静默 CPU <code>App 0.0% / 引擎 0.1%</code>）。</p>
+<p>今天不堆 macOS 底层技术细节，重点摊开我这三周摸索出来的 <strong>4 步 AI Agent 协作工作流</strong>——这套管住 Agent 不瞎改的办法，前端、后端、任何语言的项目都能直接套用。</p>
+<hr/>
+<p>先放一下三轮改下来的真机对比（Apple M1）：</p>
+<table>
+<thead>
+<tr>
+<th align="left">指标</th>
+<th align="left"><code>v1.0</code>（初版）</th>
+<th align="left"><code>v1.6.2</code>（上月第一轮）</th>
+<th align="left"><code>v2.4.0</code>（本轮收官）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>后台整套物理内存</strong></td>
+<td align="left">~960 MB（峰值破 1.1 GB）</td>
+<td align="left">~230 MB</td>
+<td align="left"><strong>~48–76 MB</strong>（活跃 TUN 实测 <code>72 MiB</code>）</td>
+</tr>
+<tr>
+<td align="left"><strong>关窗界面进程内存</strong></td>
+<td align="left">195 MB</td>
+<td align="left">80.2 MB</td>
+<td align="left"><strong>14.4 MB</strong>（活跃实测 <code>17 MiB</code>）</td>
+</tr>
+<tr>
+<td align="left"><strong>后台静默 CPU / 安装包</strong></td>
+<td align="left">偶发飙高 / DMG 66 MB</td>
+<td align="left">0.1% / DMG 21.9 MB</td>
+<td align="left"><strong>App 0.0% · 引擎 0.1%</strong> / DMG 23.4 MB</td>
+</tr>
+</tbody></table><p><em>(注：从 v1.6 到 v2.4 还顺手重写了 120fps 监控列表、链式代理弹窗和防漏体检，在功能变多的前提下把后台内存又砍掉了大半。)</em></p>
+<hr/>
+<p>这三周踩完坑，我总结出 4 个挺管用的习惯：</p>
+<p><strong>1. 先让它把验收脚本写出来，再准它改业务代码</strong></p>
+<p>用 AI 做性能或重构最大的坑，就是<strong>让它既当运动员又当裁判</strong>。以前直接喊「帮我压内存」，Agent 改完几百行代码，自信地写一页总结说「预计内存下降 40%」，结果一跑真机纹丝不动。</p>
+<p>这轮我定了一条死规矩：<strong>一行优化代码都不准先写，先让 Agent 把自动化性能门禁脚本写出来</strong>（仓库里的 <code>scripts/<a href="http://perf-gate.sh" rel="nofollow">perf-gate.sh</a></code>），再建一张全库唯一的基准文档 <code>docs/perf/<a href="http://baseline.md" rel="nofollow">baseline.md</a></code>。脚本直接跑真机采集每个进程的物理内存、多采样静默 CPU 和 <code>.app</code> 体积，按 <code>v1 (360 MB) / v2 (60 MB) / v3 (40 MB)</code> 设好硬红线。</p>
+<p>立完尺子后，Agent 的行为立刻变老实了：</p>
+<ul>
+<li>每一刀改完必须自己跑一遍门禁拿真实数字对比，没降就不算过；</li>
+<li>后面我再让 Agent 加新功能时，发版前顺手跑一下门禁，彻底杜绝「刚省下来的内存，过两天写新需求又全吐回去」。</li>
+</ul>
+<p><strong>2. 不准它猜哪儿慢，先跑工具把账对清楚</strong></p>
+<p>进入深水区后，最怕 Agent 凭直觉优化。我改成了固定两步走：</p>
+<ol>
+<li><strong>先只读诊断，不准改代码</strong>：要求 Agent 调用系统现成的测量工具（macOS 上就是 <code>footprint</code>、<code>vmmap</code>、<code>leaks</code>），把内存按 MB 拆成一张账单，告诉我究竟是哪几个模块在占坑；</li>
+<li><strong>先分两栏出方案，人点头再动手</strong>：把候选改动分成「零副作用、不影响体验的直接修」和「有架构权衡、需要人拍板的」，看清代价再动。</li>
+</ol>
+<p>靠这步强制对账，Agent 自己揪出了好几个我平时根本想不到的隐形吃内存大户——比如离屏页面没卸载的渲染缓存、图标矢量树长期驻留、语言包解析进堆、切页面时数据库连接延迟 10 秒才收、甚至硬件传感器读取时的句柄泄漏。全是拿真实采样证据抓出来的，改完零误伤。</p>
+<p><strong>3. 卡死在系统天花板时，人来改题，别跟 AI 一起死磕</strong></p>
+<p>这是整轮里最有感触的一点：<strong>AI Agent 很擅长在给定约束内写完复杂实现，但卡在固有思路里时，往往需要人跳出来改题目。</strong></p>
+<p>当时做到一半，即使关掉主窗口、把所有界面对象全销毁了，前端进程还是死赖着 <strong>80.2 MB</strong> 不放——因为系统框架和内存分配器一旦打开过完整窗口，就不会把占过的脏页乖乖还给系统。如果继续催 Agent「帮我把 80 MB 降下来」，它只会在销毁视图里反复打转。</p>
+<p>我直接停下来给 Agent 改了题目，只提了 3 条硬边界，不管具体怎么写：</p>
+<ol>
+<li>不用死磕单进程释放了，允许关窗时静默换班成一个只留菜单栏图标的轻量状态；</li>
+<li><strong>绝对不能拆出第二个独立程序</strong>（避免签名、打包和自动更新变复杂）；</li>
+<li>换班过程<strong>代理连接绝对不能断</strong>，而且如果用户手快在换班中途又点了菜单栏开窗，必须能安全取消、不能卡死。</li>
+</ol>
+<p>把方向和边界拍死之后，Agent 自己设计并落地了一套同二进制静默换班加本地安全握手的方案，一次就把关窗界面内存从 <strong>80.2 MB 砸到了 14.4 MB</strong>，且切换无感、零断流。</p>
+<p><strong>4. 顺手接了个本地 MCP，连排错也让它自己干</strong></p>
+<p>既然平时写代码已经离不开 Claude Code 和 Codex，这次顺手把客户端精简成了 <strong>10 个本地 MCP 工具</strong>（默认只读、响应不到 1 毫秒），直接接进终端里的 AI Agent。</p>
+<p>现在代理偶尔抽风或者想复盘 Token 开销，我都懒得切窗口翻日志——直接在写代码的终端里问 Agent「刚才请求为什么超时」「这周哪条会话最烧钱」，让 Agent 自己查自己的网络状态和账单。</p>
+<p><img alt="Pax Connect 主界面与流量监控" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://paxproxy.org/assets/demo/overview.webp?v=20261227"/></p>
+<p><img alt="Pax Connect 右键链式代理弹窗" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://paxproxy.org/assets/demo/connections-chain-modal.webp?v=20261227"/></p>
+<hr/>
+<p>整个项目代码、刚才提到的门禁脚本 <code>scripts/<a href="http://perf-gate.sh" rel="nofollow">perf-gate.sh</a></code> 和基准表都在 GitHub 上（GPL-3.0 开源）。如果你也是 M 芯片 Mac（需要 macOS 15.0+），平时懒得手写配置、想按软件单独分流或者右键接链式代理，可以直接 <code>brew</code> 装来试试，或者翻翻脚本参考下门禁怎么写的也行：</p>
+<pre><code class="language-bash">brew install --cask moore-developers/tap/pax-connect
+</code></pre>
+<ul>
+<li>GitHub：<a href="https://github.com/Moore-developers/pax-connect-app" rel="nofollow">https://github.com/Moore-developers/pax-connect-app</a></li>
+<li>官网和在线防漏检测：<a href="https://paxproxy.org/?utm_source=v2ex&amp;utm_medium=community&amp;utm_campaign=v240_star75&amp;utm_content=agent_perf" rel="nofollow">https://paxproxy.org/?utm_source=v2ex&amp;utm_medium=community&amp;utm_campaign=v240_star75&amp;utm_content=agent_perf</a></li>
+</ul>
+<p>顺嘴提两句小门槛免得白下载：只支持 Apple Silicon，纯本地客户端不提供节点；因为是个人开源项目没花钱买 Apple 公证（Releases 里给了 SHA-256），第一次打开需要在「隐私与安全性」里点一下「仍要打开」。</p>
+<p>现在仓库 53 颗星，差 22 颗就能进官方 <code>homebrew-cask</code>（以后就不用加 tap 了），如果用着顺手或者觉得这套 Agent 控盘方法有启发，随手给颗星就行。</p>
+<p>另外也挺想听听大家的做法：你们平时拿 Claude Code / Codex / Cursor 啃性能优化或者大重构的时候，是怎么防着它一边改一边把别的地方改坏的？</p>
+
+	]]></content>
+</entry><entry>
+	<title>Tibo 还会提前给预测时间，Antigravity 都不给，每次才用一点点就重置了。。。</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269423#reply15" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269423</id>
+	<published>2027-01-02T08:15:09Z</published>
+	<updated>2027-01-02T11:02:49Z</updated>
+	<author>
+		<name>androidCoder</name>
+		<uri>https://www.v2ex.com/member/androidCoder</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	
+	]]></content>
+</entry><entry>
+	<title>使用 CPA 反代 claude 大家有没有发觉额度用的太快了，额度变少了</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269434#reply1" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269434</id>
+	<published>2027-01-02T09:52:31Z</published>
+	<updated>2027-01-02T10:16:32Z</updated>
+	<author>
+		<name>bigbigeggs</name>
+		<uri>https://www.v2ex.com/member/bigbigeggs</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>之前本地直接使用 claude 订阅，做三个视频才有用 60%-70%</p>
+<p>被封之后开了一个新号，使用 CPA 反代</p>
+<p>今天做了一个视频 已经用了 40%，太特么夸张了</p>
+<p>CPA 没有名字缓存的问题，还是 claude 官方对 CPA 这种反代有特殊限制</p>
+<p>有没有大佬遇到过，很直观的感觉</p>
+
+	]]></content>
+</entry><entry>
+	<title>XXL-AI 产品演示（可喷、请勿攻击系统）</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269467#reply0" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269467</id>
+	<published>2027-01-02T14:11:48Z</published>
+	<updated>2027-01-02T10:11:48Z</updated>
+	<author>
+		<name>xuxueli</name>
+		<uri>https://www.v2ex.com/member/xuxueli</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<h3>1.简介</h3>
+<p>XXL-AI 是一个「<strong>云本结合</strong>」的 AI Agent 开发平台，提供两种品牌同源、能力互补的交付形态，可按使用场景灵活组合选用。现已开放源代码并接入多家公司线上产品线，开箱即用。</p>
+<blockquote>
+<ul>
+<li><strong>云版</strong>：以 Agent 编排为中枢，标准化扩展「MCP + SKILL + RAG」，配套多供应商、空间隔离、RBAC 权限与流式对话等工程化底座，可快速构建并一键发布 Agent。开箱即用，支持集群部署与生产落地。</li>
+<li><strong>本地版</strong>：跨平台桌面客户端，本地优先、数据不出本机，支持三档权限、工作区隔离与丰富工具面板（文件/浏览器/终端/Git），支持标准化扩展「MCP + SKILL + RAG」及 Agent 编排。下载安装即用，支持多系统版本。</li>
+</ul>
+</blockquote>
+<h3>2.项目资料</h3>
+<p>Github 地址：<a href="https://github.com/xuxueli/xxl-ai" rel="nofollow">https://github.com/xuxueli/xxl-ai</a></p>
+<h3>3.本地版演示：Computer Use</h3>
+<p>本地版 XXL-AI 具备浏览器/电脑操作能力，此处实操录屏展示：AI 接管电脑，登陆并操作系统。</p>
+<ul>
+<li><strong>演示视频查看</strong>（见文章顶部视频）：<a href="https://mp.weixin.qq.com/s/rGuweH6dRFRFyPIlyyKWzQ" rel="nofollow">https://mp.weixin.qq.com/s/rGuweH6dRFRFyPIlyyKWzQ</a></li>
+</ul>
+<h3>4.云版演示：自定义搭建 Agent + 挂载工具</h3>
+<p>通过阿里云容器部署的「云版」XXL-AI，支持在线搭建发布多个 Agent、支持自定义 “系统指令/SKILL/MCP/RAG 等”等。</p>
+<p>此处搭建 2 个演示 Agent，仅供演示体验、请勿攻击：</p>
+<ul>
+<li>a、<strong>Hi Agent</strong>（配置了 Fetch MCP + Bash 工具 + 隔离沙箱）：<a href="http://121.196.149.187:8080/#/chat/40bd05136fc34d11b88e1e401d26f50e" rel="nofollow">http://121.196.149.187:8080/#/chat/40bd05136fc34d11b88e1e401d26f50e</a></li>
+<li>b、<strong>深夜食堂·阿武</strong>（配置了 Fetch MCP + 长期记忆）：<a href="http://121.196.149.187:8080/#/chat/cdf76e3b18e14cdabdf0c5c1973f02a9" rel="nofollow">http://121.196.149.187:8080/#/chat/cdf76e3b18e14cdabdf0c5c1973f02a9</a></li>
+</ul>
+
+	]]></content>
+</entry><entry>
+	<title>如果我严格按照额度用，其实重置相当于没卵用</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269421#reply3" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269421</id>
+	<published>2027-01-02T07:41:58Z</published>
+	<updated>2027-01-02T09:26:45Z</updated>
+	<author>
+		<name>loverorser</name>
+		<uri>https://www.v2ex.com/member/loverorser</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>假设每天严格用 100/7=14.28％额度<br/>
+假设不会预告/预告当天重置额度</p>
+<p>其实重不重置所谓了</p>
+<p>根本原因是重置了，下一轮重置时间也延后了七天（其实这个问题之前也有很多人讲过）</p>
+<p>最赚的是，发重置卡/重置不影响下一次重置时间/永远每周一固定重置</p>
+
+	]]></content>
+</entry><entry>
+	<title>agy 又重置了，时间紧任务重</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269359#reply22" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269359</id>
+	<published>2027-01-01T23:30:42Z</published>
+	<updated>2027-01-02T08:52:17Z</updated>
+	<author>
+		<name>yuyinws</name>
+		<uri>https://www.v2ex.com/member/yuyinws</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>agy 重置并不会影响自然重置的时间，因此大部分人应该在明天就会自然重置，所以只有一天的时间来蹬了😂</p>
+<p>时间紧任务重</p>
+<p><img alt="1000023434" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://pub.mini-tools.uk/30-day/6b4e8f1b-5ba2-44e6-af68-686967860bed.png"/></p>
+<p>追踪最新的 agy 和 Gemini 动态: <a href="https://agytracker.com" rel="nofollow">https://agytracker.com</a></p>
+
+	]]></content>
+</entry><entry>
+	<title>失业了，也尝试 vibe 一款小游戏</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269375#reply6" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269375</id>
+	<published>2027-01-02T03:13:28Z</published>
+	<updated>2027-01-02T06:38:38Z</updated>
+	<author>
+		<name>mirmoon</name>
+		<uri>https://www.v2ex.com/member/mirmoon</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>尝试了一下 GPT 6.3，<strong>一行代码都没写，甚至一行代码都没看，全靠许愿。</strong> 😂</p>
+<p><img alt="游戏截图" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://i.imgur.com/wAEFwoZ.jpeg"/></p>
+<p>给想开发微信小游戏的兄弟们一点建议</p>
+<h2>❗ <strong>一定要尽快把核心玩法和 UI 做出来，然后提交审核！</strong> ❗</h2>
+<p>这个游戏开发也就花了两三天，但是审核基本上一个月起步……</p>
+<p>所以，如果你也想尝试开发微信小游戏，建议按照下面的顺序来：</p>
+<ol>
+<li>确定核心玩法和 UI,可以是 demo 版的。</li>
+<li>第一时间提交审核、备案。</li>
+<li>一边等审核，一边完善游戏细节。</li>
+</ol>
+<p>千万别等到游戏全部开发完了才去提交审核，不然就会发现：</p>
+<blockquote>
+<p>写游戏只用了 3 天，等审核却用了 30 天。</p>
+</blockquote>
+
+	]]></content>
+</entry><entry>
+	<title>ChatGPT 退订且过期 2 天了，但还能用 Astra。难道是过期时额度没用完？</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269379#reply10" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269379</id>
+	<published>2027-01-02T03:34:39Z</published>
+	<updated>2027-01-02T06:33:31Z</updated>
+	<author>
+		<name>OkayBroker</name>
+		<uri>https://www.v2ex.com/member/OkayBroker</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	
+	]]></content>
+</entry><entry>
+	<title>idroid 跑 macos，当 mac mini 平替用怎么样？</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269266#reply25" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269266</id>
+	<published>2027-01-01T07:24:56Z</published>
+	<updated>2027-01-02T06:02:27Z</updated>
+	<author>
+		<name>s82kd92l</name>
+		<uri>https://www.v2ex.com/member/s82kd92l</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>有没有人试过 idroid 跑 macos 的体验呢？mac 开放程度很高，是不是正常的 vscode, chrome, xcode 之类的都能跑呢？</p>
+<p>要是体验能过得去，可以用一加 13 这种 24G+1T+原生 dp 屏幕来做个黑苹果，这个配置对应的 mac mini 得卖 1 万 2。</p>
+
+	]]></content>
+</entry><entry>
+	<title>ADE 是不是走偏了？跑 agent 还是终端最舒服，写了个 Kiteline</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269387#reply3" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269387</id>
+	<published>2027-01-02T04:16:04Z</published>
+	<updated>2027-01-02T05:48:08Z</updated>
+	<author>
+		<name>Azure99</name>
+		<uri>https://www.v2ex.com/member/Azure99</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>现在跑 agent 往往有两类极端。一类是 ADE，功能很全，但通常比较重，很多会自己包一层对话界面，CLI 上了新特性，还要等它适配。还有的会往 agent 里装一堆 hook、skill 和 MCP，影响效果不说，装多了会互相打架，甚至卸载都卸不干净。有些还会绕开 CLI 直接调用订阅账号，误判风控的事情时有发生。</p>
+<p>另一类则是只用终端，虽然干净，但 agent 开多了，看状态要一个一个盯着，多设备切换/用手机操作也不方便。</p>
+<p>于是自己写了一个，还是以终端为主，只是搬到了浏览器里。终端里跑的就是 Agent TUI，和你自己开个终端用没有区别，也不会往里面乱装东西。</p>
+<p>会话跑在自己的设备上，关掉网页也不会断。电脑上做到一半，出门用手机无缝接续。几台设备都连到自己部署的 server 上，0 侵入，0 遥测。</p>
+<p><a href="https://github.com/Azure99/kiteline" rel="nofollow">https://github.com/Azure99/kiteline</a></p>
+<p><img alt="" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://i.imgur.com/c47rdWk.png"/></p>
+<p>agent 之间协作也是直接操作终端，和人一样看画面、输入、等结果，另一台设备上的也可以，你随时能接管。</p>
+<p><img alt="" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://i.imgur.com/JlgCFfO.png"/></p>
+
+	]]></content>
+</entry><entry>
+	<title>开源项目：写本地多 AI Agent 编排的桌面应用时，顺手造了个轮子解决缓存查询</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269360#reply3" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269360</id>
+	<published>2027-01-02T00:26:25Z</published>
+	<updated>2027-01-02T01:26:25Z</updated>
+	<author>
+		<name>shibiaono1</name>
+		<uri>https://www.v2ex.com/member/shibiaono1</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>最近在用 Go 写一个 AI Agent 桌面应用，期间也看了不少 Orca、Paseo、T3 Code 的源码。</p>
+<p>Paseo 用了 TanStack Query 获取 Provider 信息、Git 分支列表，Orca 的移动端也用了 TanStack Query 管理 Git 工作区状态，T3 Code 之前也用过，后来换成了 Effect Atom。</p>
+<p>在 Orca 里面还翻到一段<a href="https://github.com/stablyai/orca/blob/main/src/main/text-generation/models/model-discovery-host-cache.ts" rel="nofollow">获取模型列表的代码</a>，跟我遇到的问题一样，获取 Codex 的模型列表需要启动一个 app-server，他们给这部分数据设置了 10 分钟的缓存。</p>
+<p>用户每次打开模型选择器，都需要启动对应的 Codex、OpenCode 进程，等初始化完成后才能获取模型列表，整个过程大概需要 3～4 秒。</p>
+<p>另外还需要从 models.dev 获取各个自定义 Provider 的模型信息，以及扫描用户本地安装的 IDE，方便直接使用指定的 IDE 打开项目。</p>
+<p>用户可能一分钟内打开十次模型选择器，但模型列表几个星期都不会变化。每天打开几十次项目，可能几个月才会安装或者卸载一次 IDE。</p>
+<p>这些数据缓存几个小时甚至几天都没什么问题。</p>
+<p>Git 相关的数据就需要频繁更新了。</p>
+<p>比如用户同时开了几个 Codex 会话，让它们在不同的 worktree 里面写代码，左边的项目列表需要显示每个 worktree 当前所在的分支、增加和删除了多少行代码，点进某个会话还需要看到具体修改了哪些文件。</p>
+<p>期间 Codex 随时都有可能修改文件、提交代码、切换分支，用户自己也可能在 IDE 里面做这些操作。</p>
+<p>如果每个组件都单独去获取这些数据，光是 git status 就得重复执行好多次。尤其是同时打开多个窗口的时候，每个窗口都有自己独立的 WebView。</p>
+<p>之前写前端的时候很喜欢用 TanStack Query，原本也打算直接用的，不过考虑到几个窗口共用一个 Go 进程，还是觉得把这部分逻辑放到 Go 里面比较合适。</p>
+<p>我希望在 Go 里面也能像用 TanStack Query 一样，给个 key，传个获取数据的函数，设置一下缓存时间和轮询间隔，剩下的交给库去处理。</p>
+<p>比如几个地方同时订阅同一个 worktree 的 Git 状态，共用一份数据和一个轮询任务。关闭其中一个窗口不影响其他窗口，等最后一个订阅取消了再停止轮询。</p>
+<p>在设置页面修改了 Provider 的配置，已经打开的几个聊天窗口也能自动获取最新的模型列表，不用自己维护各个窗口之间的数据同步。</p>
+<p>在 GitHub 上找了一圈，singleflight、otter、dataloader 这些库都能解决一部分需求，没找到一个跟 TanStack Query 比较接近的，就自己写了一个，语法糖相似，零第三方依赖，轻量，性能极快，v0.4.0 在 Apple M3 Pro 上，8 个 worker 并发读取同一个已经缓存的 key，每秒能读 2.8 亿次。</p>
+<p>开源仓库：<a href="https://github.com/Waterkyuu/soroi" rel="nofollow">https://github.com/Waterkyuu/soroi</a> （感兴趣可以 star 支持一下，有问题可以 issue 我，我会及时反馈）</p>
+<p>取名叫 soroi，来自日语里的「揃い」。</p>
+<p>后来又陆续加了自动批处理、并发限制、失败重试、无限分页、LRU 淘汰、Redis 共享缓存、跨实例缓存失效等功能，我想把它做的更全面，更通用，无需再在各个库里统一切换。</p>
+<p>也用 Wails、Fyne、MyGo 等框架写了一些 Demo，包括 Git 客户端、Docker 容器管理器、GitHub Actions 监控台、音频编辑器等，感兴趣的可以看看<a href="https://github.com/Waterkyuu/soroi#examples" rel="nofollow">运行效果</a>。</p>
+<p>Go 1.22+，核心库零第三方依赖，MIT 协议。</p>
+
+	]]></content>
+</entry><entry>
+	<title>用软路由和 iPhone 全家桶的记得关热点</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269369#reply9" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269369</id>
+	<published>2027-01-02T02:23:55Z</published>
+	<updated>2027-01-02T01:23:55Z</updated>
+	<author>
+		<name>383394544</name>
+		<uri>https://www.v2ex.com/member/383394544</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>刚才工作呢，屋里 wifi 突然断了，结果 mac 自动启动了 iPhone 的热点，差点送头。</p>
+
+	]]></content>
+</entry><entry>
+	<title>做独立游戏开发，现在到底该怎么办？</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269335#reply13" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269335</id>
+	<published>2027-01-01T14:46:32Z</published>
+	<updated>2027-01-01T21:30:19Z</updated>
+	<author>
+		<name>VIPmrgj</name>
+		<uri>https://www.v2ex.com/member/VIPmrgj</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>看了网上很多的消息，包括很让人头大的下次 steam 新品节取消，我就在想现在独立游戏的“售卖想法”是否已经不行了。</p>
+<p>新游戏已经做了两个多月了，虽然还有很多很多问题要改，离发 demo 上架还很远，但总是不禁去想以后到底会不会有别人做的好玩，别人玩起来会不会觉得好玩，但是想着想着都会回到怎么去宣发，而且网上大量的 ai 快速逆向抢先发布以及游戏数量倍增导致小众游戏被淹没都让独游制作人越来越窒息</p>
+<p>不知道该怎么办了，只能问问 V 友们的想法了</p>
+
+	]]></content>
+</entry><entry>
+	<title>求购 Claude 成品号，pro 套餐</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269288#reply9" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269288</id>
+	<published>2027-01-01T10:19:27Z</published>
+	<updated>2027-01-01T18:48:19Z</updated>
+	<author>
+		<name>krystalbar</name>
+		<uri>https://www.v2ex.com/member/krystalbar</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>蹲有渠道的老板们求 Claude 账号</p>
+
+	]]></content>
+</entry><entry>
+	<title>claude 网页支付被拒</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269331#reply11" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269331</id>
+	<published>2027-01-01T14:18:14Z</published>
+	<updated>2027-01-01T18:14:46Z</updated>
+	<author>
+		<name>hanssx</name>
+		<uri>https://www.v2ex.com/member/hanssx</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>plasma one 卡美国银行的被拒，plasma 都没有相关订单，也就是说 stripe 给拒了？现在什么 U 卡能过 claude 的网页支付啊？求推荐。</p>
+
+	]]></content>
+</entry><entry>
+	<title>求推荐支持自定义模型、支持文件查看 跳转等 ide 功能的编程工具</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269345#reply2" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269345</id>
+	<published>2027-01-01T15:59:56Z</published>
+	<updated>2027-01-01T17:59:56Z</updated>
+	<author>
+		<name>jedeft</name>
+		<uri>https://www.v2ex.com/member/jedeft</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>我目前用的 zed，有 bug，不太好用。求推荐平替</p>
+
+	]]></content>
+</entry><entry>
+	<title>耗大量时间精力 汉化 Smooth 0.4.0 简体中文汉化版 ~</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269237#reply4" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269237</id>
+	<published>2027-01-01T05:33:30Z</published>
+	<updated>2027-01-01T17:57:55Z</updated>
+	<author>
+		<name>buir9</name>
+		<uri>https://www.v2ex.com/member/buir9</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>兄弟们 求一个 STAR 熬了几个晚上搞定的！<br/>
+<a href="https://github.com/Buir5/Smooth-CN/" rel="nofollow">https://github.com/Buir5/Smooth-CN/</a></p>
+<p>Smooth 0.4.0 简体中文汉化版<br/>
+基于官方 fursonek/smooth v0.4.0 制作的非官方简体中文汉化版。</p>
+<p>本版改动<br/>
+界面文本汉化为简体中文：新增约 538 条中文词条，覆盖顶栏、主页面板、设置、开始菜单、窗口切换、通知、日期名称等。<br/>
+仅做文本本地化，功能、逻辑与官方 v0.4.0 一致，版本号仍为 0.4.0。<br/>
+在二进制内等长原位替换文本，文件大小与官方 v0.4.0 相同（3,359,744 字节）。<br/>
+文件校验<br/>
+文件：smooth.exe<br/>
+大小：3,359,744 字节<br/>
+SHA-256：384612422dd9943606c5f4d3251252689cf3c67274a8f65298ff113a68d1c406<br/>
+用法<br/>
+smooth.exe --try        与系统任务栏并行试用（不改动系统、不占快捷键）<br/>
+smooth.exe              正式运行<br/>
+smooth.exe --install    安装并创建快捷方式<br/>
+smooth.exe --quit       退出<br/>
+smooth.exe --uninstall  卸载<br/>
+smooth.exe --restore    恢复系统任务栏<br/>
+系统要求：Windows 11 x64。<br/>
+未签名单文件，首次运行 SmartScreen 可能提示。<br/>
+内置「检查更新」默认访问官方 GitHub Releases，点击更新后将是官方英文新版；如要保留汉化，可在「设置 → 关于」关闭检查更新。<br/>
+官方已持续更新（当前上游版本 v0.7.1），本版基于较早的 v0.4.0，更多功能与修复请以官方 Releases 为准。<br/>
+许可<br/>
+原程序：Copyright © Smooth contributors，GNU GPL-3.0（见仓库内 LICENSE）。<br/>
+本仓库为非官方汉化修改版，遵循 GPL-3.0；上游源码：<a href="https://github.com/fursonek/smooth/tree/v0.4.0" rel="nofollow">https://github.com/fursonek/smooth/tree/v0.4.0</a> 。<br/>
+如果喜欢 Smooth，也请到官方仓库点 Star。</p>
+
+	]]></content>
+</entry><entry>
+	<title>几个月前争议的 Claude 退款到账了</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269220#reply7" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269220</id>
+	<published>2027-01-01T03:17:56Z</published>
+	<updated>2027-01-01T17:53:13Z</updated>
+	<author>
+		<name>loveshuyuan</name>
+		<uri>https://www.v2ex.com/member/loveshuyuan</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>两三个月前订阅的 Claude 5X 被封了，提交了信用卡争议，今天到账舒服了，真不惯他丫的。</p>
+
+	]]></content>
+</entry><entry>
+	<title>全币种 visa 卡不能用了？</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269232#reply12" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269232</id>
+	<published>2027-01-01T04:42:35Z</published>
+	<updated>2027-01-01T17:24:20Z</updated>
+	<author>
+		<name>neworlder</name>
+		<uri>https://www.v2ex.com/member/neworlder</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>听说 openAI 和 gemini 都准备封杀大陆银行发行的 visa 卡和 master 卡了，通过 Google play 订阅也不行</p>
+
+	]]></content>
+</entry><entry>
+	<title>做了个极客风/一键安装的蜜罐服务，有人来试试吗</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269347#reply8" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269347</id>
+	<published>2027-01-01T16:15:23Z</published>
+	<updated>2027-01-01T17:15:23Z</updated>
+	<author>
+		<name>usbstack233</name>
+		<uri>https://www.v2ex.com/member/usbstack233</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>前面网站老是被攻击，一气之下搭了个蜜罐服务。</p>
+<p>最近把他们收拾成了可以一键安装的：假 sshd、假后台、自动封禁，外加一个黑底绿字的控制台。</p>
+<p>一条命令（文档里也有 agent 安装指令）装完，可以本地使用，也可以挂到 ip/网站上：</p>
+<p>代码在这儿，dddd：<a href="https://github.com/littleGabriel/honeypot-kit" rel="nofollow">https://github.com/littleGabriel/honeypot-kit</a></p>
+<p>想找几个人先帮我测测，宝塔 + 原生 nginx 混用、CentOS 7 这类老环境优先。报错了直接把自检输出丢到楼里。</p>
+<p>第一次参与开源项目，希望大家多多支持。</p>
+
+	]]></content>
+</entry><entry>
+	<title>自荐一个依值类型语言：Spore Lang</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269324#reply5" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269324</id>
+	<published>2027-01-01T13:43:08Z</published>
+	<updated>2027-01-01T16:42:08Z</updated>
+	<author>
+		<name>zrr1999</name>
+		<uri>https://www.v2ex.com/member/zrr1999</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>最开始想要做的其实是来两件事</p>
+<ol>
+<li>代码越写越快，测试越写越多，能不能找到一种更高效的测试方法？</li>
+<li>有没有一种更易读，信息密度更高，表达能力更强的语言？</li>
+</ol>
+<p>一开始我其实是割裂地看这两件事的，基本都是分开从两个独立的方向寻找一些解决方案，测试方向确实搜到了一些之前不知道的方式，变异性测试、属性测试、模糊测试之类的。<br/>
+语言也发现了很多有意思的，比如 roc、elm、unison、gleam（因为当时主要想找一些比较新的设计比较符合我的审美的语言，所以并没有特别注意到依值类型语言这个品类），确实尝试了一下直接用 gleam 描述我想干什么，然后交给 agent 去实现。</p>
+<p>后来，我逐渐意识到这两个就是一件事，是一个整体，所以萌生了创造一个语言的想法，不过最开始基本上是零基础，都是被 AI 推着走，lambda 演算和柯里化也都是现学的（早期阶段也就学了个概念），不过我当时的目标是比较清晰的，一套语言承载设计（专注可读性和表达力，也就是确立了签名为核心）和实现（专注于正确性，这个确立了期望代码是从整体到细节编写的），我最初称他为意图编程语言。其实现在来看我想做的就是一个足够强大的依值类型语言，不过我最开始并不知道这是什么。</p>
+<p>我的语言整体上分三个阶段：蛮荒阶段（在我脑子里没有类型论等语言设计理论知识指导下的随机探索、缝合）-&gt;探索阶段（学习了大量数学、类型论知识，开始系统学习类型论并开始思考最初的目标究竟是什么）-&gt;定型阶段（也就是现在这个版本，其实完成度依然不是很高）。<br/>
+分开来看，蛮荒阶段我主要参考了五个语言</p>
+<ul>
+<li>Agda 让程序可以不完整。（和依值类型语言的概念擦肩而过）</li>
+<li>Idris 让编译器理解并补全隐含信息。（再次擦肩而过）</li>
+<li>Unison 让代码拥有独立于名字的身份。（有点强行的缝合、现在觉得内容寻址必要性确实不大）</li>
+<li>Elm 让编译器能够与开发者有效沟通。</li>
+<li>Roc 让程序与外部世界的交互受到约束。<br/>
+目前除了最初对 Unison 的借鉴外，其它的特性还都流传了下来。这个第一版当时其实设计的很快，基本就是许愿，opus 给选项我直接选择，然后开始让 opus+gpt 开搓实现了，甚至开始搞自举了，但是因为设计缺陷过多，虽然 token 基本无限（要感谢 copilot 的大爽用时代），但是模型能力不太行没能力纠正很多问题，我发现迟迟落不了地，我就开始反思了。这时候进入了第二个阶段，同时还在偶然间刷到了一些群论视频，然后有了解到范畴论，后面才知道类型论，如果我记得没错的话，我应该是问 AI 范畴论能不嫩指导语言设计来着，它才跟我提到了类型论，后面其实就是按部就班的学了小半年（现在还在持续学习），然后基本确立了我要基于 CuTT 搞一个语言的核心原则，又花了很久的时间才基本设计出了雏形。</li>
+</ul>
+<p>总结一下，Spore Lang 就是想要做到读最少的代码来确保更多的代码量的正确性，下面是与主要竞品和最近比较火的语言的对比。</p>
+<table>
+<thead>
+<tr>
+<th>语言</th>
+<th>核心特色</th>
+<th>与 Spore 最大的设计差异</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rust</strong></td>
+<td>所有权、借用检查、内存安全</td>
+<td>语法最为接近，但 Spore 是依值类型语言，可以在类型中表达并证明程序的行为</td>
+</tr>
+<tr>
+<td><strong>MoonBit</strong></td>
+<td>多后端编译、AI 编程、形式化验证</td>
+<td>MoonBit 通过 Why3 和外部求解器验证，Spore 直接通过类型系统检查证明</td>
+</tr>
+<tr>
+<td><strong>Rattle</strong></td>
+<td>面向 AI 的可验证系统编程</td>
+<td>Rattle 写程序，AnTT 写契约和证明。Spore 将三者统一在一套表面语言中</td>
+</tr>
+<tr>
+<td><strong>F*</strong></td>
+<td>依值类型、精化类型、SMT 自动证明</td>
+<td>F* 强调自动化求解，Spore 更强调通过普通函数显式构造和组合证明</td>
+</tr>
+<tr>
+<td><strong>Agda</strong></td>
+<td>交互式证明、依值类型、立方类型论</td>
+<td>理论基础接近 Cubical Agda，Spore 更强调传统编程语法、工程开发和 Platform 机制</td>
+</tr>
+<tr>
+<td><strong>Spore</strong></td>
+<td><strong>依值类型、立方路径、精化类型、Platform、人机协作</strong></td>
+<td><strong>用一套熟悉的编程语法统一程序、规格与证明</strong></td>
+</tr>
+</tbody></table><p>诚实地说，如果不看表面语法和具体细节，Spore 和 agda （CuTT）思路很像，都是比较追求构造性的，不引入 lean4 那种策略，Spore 的创新在于是目前唯一把 CuTT 和工程语言表面结合的比较好的语言，至于 AnTT + Rattle，他是带+的，语法表面根本不统一。</p>
+<p>下面是用 Spore 写的函数外延性（Function Extensionality）的证明</p>
+<pre><code class="language-sp">fn same_function[A: Type, B: Type](
+    f: A -&gt; B,
+    g: A -&gt; B,
+    same: (x: A) -&gt; (f(x) ~~ g(x))
+) -&gt; (f ~~ g) {
+    @i =&gt; x =&gt; same(x)@i
+}
+</code></pre>
+<p>以下是一些我觉得可能被问到的问题，提前回答一下</p>
+<ul>
+<li>既然都是 CuTT + rust-like，为什么已经有 Rattle，还值得做 Spore？<br/>
+Spore 去年三月就开始做了，Rattle 去年十二月才出的</li>
+<li>普通开发者为什么要学习一门带证明的语言？<br/>
+学习门槛已经足够低了，而且 Spore 的本质与 Agda 不同，Agda 是主要就是为了证明，而 Spore 的用户不需要关心什么是证明。</li>
+</ul>
+<h3>Spore 的核心优势与特性</h3>
+<p>Spore 希望降低形式化验证的使用门槛，让普通开发者也能在日常编程中使用数学证明，同时让 AI 生成的代码拥有更可靠的验收标准。</p>
+<ol>
+<li>
+<p><strong>一套语法，统一程序、规格与证明</strong><br/>
+采用接近 Rust 的语法设计。写函数、定义规格、构造证明都使用同一套语法，无需额外学习一门证明语言。</p>
+</li>
+<li>
+<p><strong>依值类型（Dependent Types）</strong><br/>
+类型可以依赖具体的值。函数签名既能描述输入输出的类型，也能表达输入与输出之间必须满足的数学关系。</p>
+</li>
+<li>
+<p><strong>精化类型（Refinement Types）</strong><br/>
+可以直接定义 <code>Int when (self &gt;= 0)</code> 这样的类型，将业务约束纳入类型系统，让编译器检查相关证据。</p>
+</li>
+<li>
+<p><strong>立方类型论（CuTT）与路径证明</strong><br/>
+同时支持恒等类型 <code>~=</code> 和立方路径 <code>~~</code>，让相等性拥有计算意义，可以直接构造函数外延性等数学证明。</p>
+</li>
+<li>
+<p><strong>面向人类与 AI 协作的类型洞（Typed Holes）</strong><br/>
+使用 <code>@{}</code> 保留尚未完成的实现。编译器提供结构化上下文，开发者可以先固定规格，再让 AI 填充实现并检查候选代码。</p>
+</li>
+<li>
+<p><strong>纯度系统与 Platform 机制</strong><br/>
+通过 <code>-&gt;</code> 和 <code>~&gt;</code> 区分纯计算与允许副作用的计算。应用通过 Platform 访问外部能力，支持在运行前审计宿主依赖。</p>
+</li>
+<li>
+<p><strong>证明擦除（Proof Erasure）</strong><br/>
+编译器检查标记为 <code>erased</code> 的证明，运行时无需存储这些证明字段，减少引入形式化验证带来的运行时负担。</p>
+</li>
+<li>
+<p><strong>独立的编译器与原生执行能力</strong><br/>
+Spore 自身检查程序与证明，无需依赖外部证明助手，同时支持原生编译、解释执行以及部分 WebAssembly 编译场景。</p>
+</li>
+</ol>
+<h3>项目地址与安装</h3>
+<p>Spore 已经开源，目前处于研究预览阶段（v0.0.1-alpha.6），正在快速迭代，欢迎感兴趣的朋友尝试，也欢迎大家对语言设计提出建议。</p>
+<ul>
+<li><a href="https://spore-lang.dev/zh/" rel="nofollow">官方网站</a> —— 了解语言设计理念和核心特性</li>
+<li><a href="https://github.com/spore-lang/spore" rel="nofollow">GitHub</a> —— 编译器源码，欢迎 Star、Issue 和 PR</li>
+<li><a href="https://docs.spore-lang.dev/zh/getting-started/" rel="nofollow">中文文档</a> —— 从安装到写下第一个证明</li>
+<li><a href="https://spore-lang.dev/zh/compare/" rel="nofollow">语言对比</a> —— 与其他编程语言的设计差异</li>
+<li><a href="https://github.com/spore-lang/spore/tree/main/examples" rel="nofollow">代码示例</a> —— 从基础语法到带正确性证明的编译器</li>
+<li><a href="https://github.com/spore-lang/spore-spec" rel="nofollow">语言规范</a> —— 类型系统、形式语义和元理论证明</li>
+</ul>
+<p>目前支持 macOS（Apple Silicon）和 Linux（x86_64、ARM64），可以通过一条命令安装。</p>
+<pre><code class="language-bash">curl -fsSL https://spore-lang.dev/install.sh | sh
+</code></pre>
+<p>安装完成后，可以在空目录里试试第一个例子。</p>
+<pre><code class="language-bash">curl -fsSLO https://spore-lang.dev/grow.sp
+spore check grow.sp
+spore run grow.sp
+</code></pre>
+<p>运行结果是 <code>42</code>。试着把第一行的 <code>n + 1</code> 改成 <code>n + 2</code>，保持证明不变，再执行一次 <code>spore check grow.sp</code>，就能直观地感受到依值类型给日常编程带来的变化。</p>
+
+	]]></content>
+</entry><entry>
+	<title>这次重置后额度拉了，掉的飞快</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269230#reply16" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269230</id>
+	<published>2027-01-01T04:31:24Z</published>
+	<updated>2027-01-01T15:57:32Z</updated>
+	<author>
+		<name>jiuzhougege</name>
+		<uri>https://www.v2ex.com/member/jiuzhougege</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>1 个对话 2 小时掉了 30%了<br/>
+昨天还蹬不动呢</p>
+
+	]]></content>
+</entry><entry>
+	<title>开源：项目从 60 分到 90 分困难？不如让它记住自己本该成为的简洁模样</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269478#reply0" />
+	<id>tag:www.v2ex.com,2027-01-02:/t/1269478</id>
+	<published>2027-01-02T15:51:17Z</published>
+	<updated>2027-01-01T15:51:17Z</updated>
+	<author>
+		<name>xyatyan</name>
+		<uri>https://www.v2ex.com/member/xyatyan</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>你是否在 Vibe Coding 中遇到过这样的情景：</p>
+<p>从零搭建项目到 60 分的过程迅速而令人欣喜；而打磨到 80 分、90 分以上的过程却臃肿而令人抓狂。你的项目渐渐在 AI 们为了完成任务而搭建的捷径中，变成了一座高耦合的 AI 屎山。</p>
+<ul>
+<li><strong>你试过提示词与文档</strong>：但上下文一长，这些软约束偶尔就被抛在脑后，还凭空堆积了大量只言片语，Token 消耗也越来越大。</li>
+<li><strong>你试过测试与约束</strong>：但人写的测试总有面对边界情况的漏洞，还消耗精力；而 AI 写的测试，存在迎合任务的可能，更别说 CI 与测试的时间开销也是一种累积的负担。</li>
+<li>
+<strong>你试过 AI 交叉审计</strong>：<ul>
+<li>🛡️ <strong>某防御性 AI</strong>，总是在一个个边界情况上钻牛角尖，一轮全量测试越拉越长；</li>
+<li>🧭 <strong>某自主性 AI</strong>，偶尔在一个不经意的细节上自作主张，直接带偏了开发的方向；</li>
+<li>🎨 <strong>某创意性 AI</strong>，偶尔能看到不存在的事实，在给你的汇报中却“稳中向好”……</li>
+</ul>
+</li>
+</ul>
+<hr/>
+<blockquote>
+<p><strong>那么，不如让项目记住自己本该成为的简洁模样。</strong></p>
+</blockquote>
+<hr/>
+<p><strong>BubbleEngine（BE）</strong> 就是我业余做的一个本地工程工具（Apache-2.0 开源）：</p>
+<ul>
+<li>GitHub 仓库：<a href="https://github.com/0de2Ech0/BubbleEngine" rel="nofollow">https://github.com/0de2Ech0/BubbleEngine</a></li>
+<li>v0.7.0-beta 发布页（含源码包与 Win/Linux amd64 预编译包）：<a href="https://github.com/0de2Ech0/BubbleEngine/releases/tag/v0.7.0-beta" rel="nofollow">https://github.com/0de2Ech0/BubbleEngine/releases/tag/v0.7.0-beta</a></li>
+</ul>
+<p>它的核心思路很简单：把项目拆成自成一体、彼此嵌套、可按位置独立替换的组件（<strong>Bubble</strong>），再提供一套管理组件边界与验收要求的<strong>硬约束工具</strong>。在此基础上，BE 提供了几项挺顺手的能力：</p>
+<ol>
+<li><strong>消费方持有契约</strong>：调用方可以写下自己的验收要求。以后无论谁（或哪个 AI）重写、替换实现，调用方的底线都留在原处继续生效。</li>
+<li><strong>位置无关封装与精准复用</strong>：只要不改组件内部代码，组件自身的版本引用（哈希）严格不变；调整目录或重新组合时，BE 按实际编译输入判断哪些包要重跑、哪些可以复用已有凭证。</li>
+<li><strong>导出即原生代码，零运行时绑定</strong>：导出后的项目可以直接交给原生 Go 工具编译、测试和运行，无需 BE 运行时。</li>
+<li><strong>单点半展开调试与测量</strong>：不用展开整个仓库，就能对单个函数拉出隔离闭包、注入失败桩或导出原生微基准（诊断结果不替代正式验收）。</li>
+<li><strong>自举开发</strong>：BE 引擎自己就是一个示范项目。源码包里的 <code>roots/engine-0.6.bubble</code> 可以直接用 <code>be open</code> 打开，查看架构、跑测试或继续开发。</li>
+</ol>
+<h2>目前还存在的一些局限</h2>
+<ul>
+<li><strong>语言与依赖</strong>：目前原生一等语言只有 <strong>Go</strong>（<code>1.27.5+</code>）；外部 Go 依赖只覆盖保守的单模块纯 Go <code>vendor/</code> 子集。非 Go 语言目前在 Go 端口后通过协议 03 验证了 Python / TypeScript / Rust 的外置参考适配器。</li>
+<li><strong>交接成本</strong>：导出的 Go 工程可以独立运行，但如果希望下一次修改时使用 BE 的特性辅助开发，仍需随代码保留一份模型快照和规则。</li>
+<li><strong>平台与安全边界</strong>：Windows / Linux <code>amd64</code> 已过托管 CI，手头暂无 Mac 实机，缺少 macOS 实测；目前只运行可信工程（执行时保留本机用户权限），操作系统级隔离仍在草案阶段。</li>
+</ul>
+<h2>写在最后</h2>
+<p>BE 的内核基础已经冻结下来，现在最缺的是真实使用体验和真实项目里的质疑和反馈，也欢迎任何 Issue、吐槽和有兴趣的朋友开发合作（如 Mac 、更多一等语言的适配等）！</p>
+
+	]]></content>
+</entry><entry>
+	<title>claude windows 桌面版怎么用鼠标来最小化/最大化/还原呢？ 想把窗口缩小到桌面的一半。</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269319#reply1" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269319</id>
+	<published>2027-01-01T13:12:56Z</published>
+	<updated>2027-01-01T15:43:28Z</updated>
+	<author>
+		<name>blackantt</name>
+		<uri>https://www.v2ex.com/member/blackantt</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>1.claude windows 桌面版怎么用鼠标来最小化/最大化/还原呢？  想把窗口缩小到桌面的一半。<br/>
+2.RDP 时，远程 claude 桌面已经最大化，这是怎么把 claude 窗口缩小到桌面的一半？</p>
+
+	]]></content>
+</entry><entry>
+	<title>以前赠送的额度用量清零了吗？</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269272#reply6" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269272</id>
+	<published>2027-01-01T08:39:34Z</published>
+	<updated>2027-01-01T14:08:46Z</updated>
+	<author>
+		<name>Alwaysonline</name>
+		<uri>https://www.v2ex.com/member/Alwaysonline</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>以前赠送的 60000 多点，清零了吗？？？？</p>
+
+	]]></content>
+</entry><entry>
+	<title>2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269061#reply61" />
+	<id>tag:www.v2ex.com,2026-12-31:/t/1269061</id>
+	<published>2026-12-31T06:22:34Z</published>
+	<updated>2027-01-01T14:03:08Z</updated>
+	<author>
+		<name>OkayBroker</name>
+		<uri>https://www.v2ex.com/member/OkayBroker</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	
+	]]></content>
+</entry><entry>
+	<title>一直在 remote Linux console 上开发的同学多么</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269281#reply9" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269281</id>
+	<published>2027-01-01T09:26:20Z</published>
+	<updated>2027-01-01T13:26:20Z</updated>
+	<author>
+		<name>jackyzdev</name>
+		<uri>https://www.v2ex.com/member/jackyzdev</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>好几台 linux 电脑，主要 remote 其中一台，其他几台更多时候让 Agent 自动 remote 去跑测试 </p>
+<p>苹果笔记本基本就是终端， 虽然配置也不低。</p>
+
+	]]></content>
+</entry><entry>
+	<title>2027.1.1</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269296#reply6" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269296</id>
+	<published>2027-01-01T10:49:38Z</published>
+	<updated>2027-01-01T11:38:40Z</updated>
+	<author>
+		<name>coefu</name>
+		<uri>https://www.v2ex.com/member/coefu</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p><a href="https://huggingface.co/Agnes-AI/Agnes-3.1-Pro" rel="nofollow">https://huggingface.co/Agnes-AI/Agnes-3.1-Pro</a></p>
+<p>我有种预感，这个模型要爆了。</p>
+<p>GPQA-Diamond	94.42	</p>
+<p>HLE-Diamond	40.7	</p>
+<p>这个成绩，要是能把幻觉率控制的低一点，最强王者了。</p>
+
+	]]></content>
+</entry><entry>
+	<title>寻一款安卓指纹浏览器，有推荐的吗？</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269278#reply4" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269278</id>
+	<published>2027-01-01T09:04:13Z</published>
+	<updated>2027-01-01T11:03:13Z</updated>
+	<author>
+		<name>yywang</name>
+		<uri>https://www.v2ex.com/member/yywang</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>用来多账户环境隔离的，有推荐的吗祝各位佬元旦快乐</p>
+
+	]]></content>
+</entry><entry>
+	<title>站里有测试 grok5 的老哥吗，实际写代码到底能不能打？</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269279#reply2" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269279</id>
+	<published>2027-01-01T09:04:46Z</published>
+	<updated>2027-01-01T11:00:30Z</updated>
+	<author>
+		<name>lyl123321</name>
+		<uri>https://www.v2ex.com/member/lyl123321</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>看今天出来的第三方跑分在 60 分上下，离 opus5.6 和 astra 还差一点，有上手实测的老哥说说写代码怎么样？</p>
+
+	]]></content>
+</entry><entry>
+	<title>有必要 claude 吗？</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269135#reply35" />
+	<id>tag:www.v2ex.com,2026-12-31:/t/1269135</id>
+	<published>2026-12-31T09:48:18Z</published>
+	<updated>2027-01-01T08:35:26Z</updated>
+	<author>
+		<name>Finest</name>
+		<uri>https://www.v2ex.com/member/Finest</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>目前公司提供的 ds 已经能解决我工作上的所有开发, token 不限量</p>
+<p>同事自己买了 claude max，推荐我也开一下，说效率和质量都更好</p>
+<p>有没有这个必要？</p>
+
+	]]></content>
+</entry><entry>
+	<title>为什么很多模型的思考档位只有 low, high, max 没有 medium</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269301#reply1" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269301</id>
+	<published>2027-01-01T11:05:19Z</published>
+	<updated>2027-01-01T08:05:19Z</updated>
+	<author>
+		<name>383394544</name>
+		<uri>https://www.v2ex.com/member/383394544</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	
+	]]></content>
+</entry><entry>
+	<title>求 deepseek 无审核版在线站点推荐</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269056#reply4" />
+	<id>tag:www.v2ex.com,2026-12-31:/t/1269056</id>
+	<published>2026-12-31T06:06:48Z</published>
+	<updated>2027-01-01T07:45:03Z</updated>
+	<author>
+		<name>astonsun</name>
+		<uri>https://www.v2ex.com/member/astonsun</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	
+	]]></content>
+</entry><entry>
+	<title>兄弟们，9 点重置</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269197#reply16" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269197</id>
+	<published>2027-01-01T00:59:01Z</published>
+	<updated>2027-01-01T04:17:45Z</updated>
+	<author>
+		<name>renyiqiu</name>
+		<uri>https://www.v2ex.com/member/renyiqiu</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>继续蹬爆它</p>
+
+	]]></content>
+</entry><entry>
+	<title>继上周的 skill-trigger 之后，又写了个默认只读的本地面板 agent-xray，用来看清 Claude Code / Codex / Cursor 到底是谁在吃开局上下文</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269218#reply0" />
+	<id>tag:www.v2ex.com,2027-01-01:/t/1269218</id>
+	<published>2027-01-01T03:13:22Z</published>
+	<updated>2027-01-01T03:12:22Z</updated>
+	<author>
+		<name>0xf1</name>
+		<uri>https://www.v2ex.com/member/0xf1</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>上周在站里发了 <code>skill-trigger</code>（用来查单个目录下 <code>SKILL.md</code> 语法、常驻 Token 和触发词打架），没想到收到不少挺实在的反馈，还合了第一个社区 PR，顺便进了 <code>awesome-claude-code-mods</code> 和 <code>Awesome-AI-Agents</code>。</p>
+<p>但我自己天天用 Claude Code、Codex 和 Cursor 切来切去时，很快发现光检查某一个 <code>skills/</code> 目录还远远不够。很多时候你刚开一个新会话，还没敲第一个字，上下文里就已经塞了一堆看不见的东西：</p>
+<p>比如个人 <code>~/.claude/<a href="http://CLAUDE.md" rel="nofollow">CLAUDE.md</a></code> 和当前项目 <code>./<a href="http://CLAUDE.md" rel="nofollow">CLAUDE.md</a></code> 写重了同一段规范；或者全局和项目底下放了两个同名的 <code>code-review</code> Skill，结果个人版本悄悄盖掉了项目里的版本；再或者 Cursor 的 <code>.mdc</code> 规则、共享 <code>~/.agents/skills/</code> 和一堆静态 MCP 配置散落在七八个隐藏目录里，根本搞不清到底哪几份真的生效了、各占多少上下文。</p>
+<p>每次想删一两个不常用的 Skill 或规则，又怕改完影响别的项目，干脆就接着做了个本地可视化小工具 **<code>agent-xray</code>**，刚发了 <code>v0.1.0</code>，一行命令就能跑：</p>
+<pre><code class="language-sh">npx @fonecc/agent-xray
+</code></pre>
+<p>如果要扫指定项目目录，或者不想开浏览器只在终端看，也可以这样跑：</p>
+<pre><code class="language-sh">npx @fonecc/agent-xray /path/to/project
+npx @fonecc/agent-xray --summary
+</code></pre>
+<p>几个我自己在设计时比较较真的点：</p>
+<ul>
+<li><strong>默认完全只读，改文件前先在树图上模拟</strong>：点开面板能按工具（Claude Code / Codex / Cursor / Shared）切标签看开局估算（Turn-0）的上下文构成。最顺手的是可以直接在 Context spectrum 树图里点选方块，实时模拟排除某份规则文件或某个 Skill 元数据之后能省下多少 Token（比如示例项目里点掉两个移动端发布 Skill，估值直接从 1,246 降到 815，−34.6%），全程不碰你的真实文件。</li>
+<li><strong>尽量贴合各客户端真实加载优先级</strong>：比如 Claude Code 的 <code>skillOverrides</code>（项目本地 &gt; 项目共享 &gt; 个人）、Codex 的 <code><a href="http://AGENTS.override.md" rel="nofollow">AGENTS.override.md</a></code> 逐层优先和 <code>[[skills.config]]</code> 末条生效、Cursor 仅统计 <code>alwaysApply: true</code> 的 <code>.mdc</code>。</li>
+<li><strong>零依赖、纯本地、不乱搞破坏</strong>：Node 20+ 零第三方运行时依赖，无遥测也不要 API Key，服务只绑 <code>127.0.0.1</code> 且每次启动生成随机 session token。进程匹配和超过 14 天的目录只做只读展示，面板里没有一键杀进程或删目录的危险按钮；如果真想在面板里停用某个 Skill/MCP 或做实时 MCP 探测，必须显式加 <code>--allow-changes</code> 重启并逐项确认，修改前会自动把原文件备份到 <code>~/.agent-xray/backups/</code>。</li>
+</ul>
+<p>提前说明下：Token 是按字符加权的估算值（实际计费和加载以各客户端为准），进程按命令特征弱匹配，不等于一定闲置。<br/>
+GitHub（MIT）：<a href="https://github.com/fonecc/agent-xray" rel="nofollow">https://github.com/fonecc/agent-xray</a><br/>
+npm：<a href="https://www.npmjs.com/package/@fonecc/agent-xray" rel="nofollow">https://www.npmjs.com/package/@fonecc/agent-xray</a></p>
+<p>大家平时同时开两三个 AI 编程工具时，都是怎么管这一堆散落的 <code><a href="http://CLAUDE.md" rel="nofollow">CLAUDE.md</a></code>、<code><a href="http://AGENTS.md" rel="nofollow">AGENTS.md</a></code>、<code>.mdc</code> 和 <code>SKILL.md</code> 的？<br/>
+欢迎直接拿自己的目录跑一下提提意见，<br/>
+如果大家还有没用完的AI订阅，欢迎大家来提提PR、共同推进。</p>
+
+	]]></content>
+</entry><entry>
+	<title>tx 这草台班子啊</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1268691#reply61" />
+	<id>tag:www.v2ex.com,2026-12-30:/t/1268691</id>
+	<published>2026-12-30T02:23:16Z</published>
+	<updated>2027-01-01T01:26:12Z</updated>
+	<author>
+		<name>kestrelBright</name>
+		<uri>https://www.v2ex.com/member/kestrelBright</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>昨天 WorkBuddy 和 CodeBuddy cli 都能正常用<br/>
+今早来一看，两端都掉了。重新登录，一会儿又掉。<br/>
+只登录 CodeBuddy cli，还是掉。<br/>
+让哈基米看了一下</p>
+<pre><code>新日志直接揭示了本质：这不是残留缓存的问题，而是当前新版 CodeBuddy CLI 自身在国内版登录与请求域名路由上的客户端代码 Bug。
+仔细看这三行日志（时间 10:07:06，是你清空缓存重新登录后发生的）：
+1. [AuthRefresh] endpoint https://copilot.tencent.com mismatches session domain www.codebuddy.cn; pin refresh to https://www.codebuddy.cn
+2. 401 ignored (endpoint mismatch): request baseURL=https://copilot.tencent.com, url=https://www.codebuddy.cn/v2/plugin/auth/token/refresh, current endpoint=https://copilot.tencent.com
+3. [SignError: Failed to refresh token (session site mismatch)]
+
+为什么重登后依然复现？
+
+• 登录阶段：你在 WSL 里执行 /login 时，走的是 cli-external-link（网页授权），国内版默认跳转的是 https://www.codebuddy.cn 完成登录，所以签发出来的 Token 记录的 session domain 天然就是 www.codebuddy.cn。
+• 业务请求阶段：CLI 发送对话请求（/v2/chat/completions）时，默认用的 endpoint 却是 https://copilot.tencent.com。
+• Token 过期自动刷新阶段：一旦 Access Token 到期（通常 1 小时左右）触发 refreshSession，ExternalLinkAuthenticationProvider 发现当前请求的 copilot.tencent.com 和会话域名 www.codebuddy.cn 不一致，于是把刷新请求发往 https://www.codebuddy.cn/v2/plugin/auth/token/refresh；但底层 HTTP 拦截器 AuthInterceptor 检查发现刷新请求的域名与 current endpoint (https://copilot.tencent.com) 不一致，直接判定为 endpoint mismatch 并吞掉了响应，抛出 Failed to refresh token (session site mismatch)。
+也就是说，只要你的对话请求走 copilot.tencent.com，而网页登录走的是 www.codebuddy.cn，每次 Token 到期自动续期都会 100% 必现这个报错。
+</code></pre>
+<p>😑</p>
+
+	]]></content>
+</entry><entry>
+	<title>关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269183#reply6" />
+	<id>tag:www.v2ex.com,2026-12-31:/t/1269183</id>
+	<published>2026-12-31T16:11:39Z</published>
+	<updated>2026-12-31T23:58:23Z</updated>
+	<author>
+		<name>sddwimw</name>
+		<uri>https://www.v2ex.com/member/sddwimw</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>在 <a href="https://news.ycombinator.com" rel="nofollow">https://news.ycombinator.com</a> 上看到，现在 Top2 的帖子都是关于 Coding Agent 非预期的收集用户本地信息，Hacker News 中大家对隐私的关注度还是挺高的。</p>
+<p><a href="https://news.ycombinator.com/item?id=51133672" rel="nofollow">ChatGPT Desktop uploads local code with training and analytics off</a></p>
+<p><a href="https://news.ycombinator.com/item?id=51130170" rel="nofollow">Claude Sift Beacon Evidence</a></p>
+
+	]]></content>
+</entry><entry>
+	<title>做个验证码识别的小接口，AI 不给我干。</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1268925#reply45" />
+	<id>tag:www.v2ex.com,2026-12-31:/t/1268925</id>
+	<published>2026-12-31T00:40:04Z</published>
+	<updated>2026-12-31T23:47:43Z</updated>
+	<author>
+		<name>tuutoo</name>
+		<uri>https://www.v2ex.com/member/tuutoo</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>刚开始我把一个网站的验证码图片下载来，然后直接发给 Gemini 识别，成功了以后。</p>
+<p>我就让它写一个识别验证码的小接口，结果它主动的在 Prompt 里加了提示词限制.<br/>
+说如果识别到是验证码，就返回 restricted_image 的错误。。。。</p>
+<p>连哄带骗，就是不肯改代码。气死我了，最后只能手工删除所有相关代码了。</p>
+<p>看看下面的交流过程，气死我了。后面气的我把对话删除了，所以现在是在 Orca 的 Log 里找的。<br/>
+开始用的 Gemini，后来 Orca 转交到 Astra，同样不肯干。<br/>
+<a href="https://i.imgur.com/E2aknGa.png" target="_blank"><img class="embedded_image" rel="noreferrer" src="https://i.imgur.com/E2aknGa.png"/></a></p>
+
+	]]></content>
+</entry><entry>
+	<title>2026 年马上过去了，可以用 AI 复盘下自己</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1268949#reply19" />
+	<id>tag:www.v2ex.com,2026-12-31:/t/1268949</id>
+	<published>2026-12-31T01:52:36Z</published>
+	<updated>2026-12-31T23:11:46Z</updated>
+	<author>
+		<name>ByteFade</name>
+		<uri>https://www.v2ex.com/member/ByteFade</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>找自己最常用的 AI，可以参考如下提示词 问下它：</p>
+<p>不要安慰我，不要迎合我，拿依据说话<br/>
+① 客观定位：结合长期对话记忆，判断我当前真实层次<br/>
+② 残酷盲区：揪出我自己意识不到、天天加固的死循环<br/>
+③ 五年推演：照这样重复下去，5 年后的我会变成什么样！</p>
+<hr/>
+<p>它的分析听着挺扎心的：做了一些自嗨的项目、太注重前端样式，没什么商业价值...<br/>
+顺便可以问问它怎么破局。</p>
+
+	]]></content>
+</entry><entry>
+	<title>Opus 5.6 默认开什么思考档位？</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1269036#reply14" />
+	<id>tag:www.v2ex.com,2026-12-31:/t/1269036</id>
+	<published>2026-12-31T04:50:27Z</published>
+	<updated>2026-12-31T22:31:14Z</updated>
+	<author>
+		<name>milkleeeeee</name>
+		<uri>https://www.v2ex.com/member/milkleeeeee</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>起因是我一直开 high，没觉得有什么问题。但最近 2 倍额度，我试了下 max，不得不说可以感觉到细节会更好，感觉 high 能打 80 分，max 能打 90 分，但速度确实太慢了，拿不准为了这部分的提升是否值得</p>
+<p>所以问下大家，你们平时开什么档位？如果是根据不同的任务有区分，那什么情况下开 max，有什么判断标准吗？</p>
+
+	]]></content>
+</entry>
+</feed>
